@@ -92,7 +92,7 @@ import data from '../data/conteudo.json';
               class="px-5 py-3 rounded-full bg-sun text-surface font-semibold text-sm shadow-elevated hover:-translate-y-0.5 transition-transform inline-flex items-center gap-2"
             >
               <Icon name="check" size={17} />
-              <span data-i18n="btnSeeRules">Regras & Wi-Fi</span>
+              <span data-i18n="btnSeeRules">Regras da Casa</span>
             </a>
             <a
               href="#praias"
@@ -110,32 +110,19 @@ import data from '../data/conteudo.json';
          CONTEÚDO QUE SURGE QUANDO O MAR E A AREIA RECUAM
          ========================================================= -->
     <div id="conteudo-guia" class="relative z-30 -mt-20 pt-6 scroll-mt-16">
-      <!-- Cartões Flutuantes de Acesso Rápido (Wi-Fi 1 Toque + Horários + Distâncias) -->
+      <!-- Cartões Flutuantes de Acesso Rápido (Wi-Fi + Horários + Distâncias) -->
       <div class="max-w-5xl mx-auto px-4">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
           <!-- Card 1: Wi-Fi -->
-          <div id="wifi-quick-card" class="ag-card ag-card-interactive p-4 flex items-center justify-between gap-3">
-            <div class="flex items-center gap-3.5 min-w-0">
-              <span class="w-11 h-11 rounded-2xl bg-sea-soft text-sea flex items-center justify-center shrink-0">
-                <Icon name="wifi" size={22} />
-              </span>
-              <div class="min-w-0">
-                <span class="text-xs font-semibold uppercase tracking-wider text-muted block">Wi-Fi da Casa</span>
-                <span class="font-semibold text-ink text-sm truncate block">Rede: {data.property.wifi.ssid}</span>
-                <span class="text-xs text-sea-ink font-medium" id="wifi-pass-display">
-                  Senha: <code class="font-mono bg-sand/80 px-1.5 py-0.5 rounded">{data.property.wifi.password}</code>
-                </span>
-              </div>
+          <div id="wifi-quick-card" class="ag-card ag-card-interactive p-4 flex items-center gap-3.5">
+            <span class="w-11 h-11 rounded-2xl bg-sea-soft text-sea flex items-center justify-center shrink-0">
+              <Icon name="wifi" size={22} />
+            </span>
+            <div class="min-w-0">
+              <span class="text-xs font-semibold uppercase tracking-wider text-muted block" data-i18n="wifiLabel">Wi-Fi da Casa</span>
+              <span class="font-semibold text-ink text-sm block" data-i18n="wifiTitle">Wi-Fi rápido incluso</span>
+              <span class="text-xs text-muted block" data-i18n="wifiSub">Senha entregue no check-in</span>
             </div>
-            <button
-              type="button"
-              id="copy-wifi-btn"
-              data-password={data.property.wifi.password}
-              class="px-3.5 py-2 rounded-full bg-sea-soft text-sea-ink hover:bg-sea hover:text-surface font-semibold text-xs transition-colors inline-flex items-center gap-1.5 shrink-0"
-            >
-              <Icon name="copy" size={14} />
-              <span id="copy-wifi-label" data-i18n="copyBtn">Copiar</span>
-            </button>
           </div>
 
           <!-- Card 2: Check-in & Check-out -->
@@ -844,10 +831,11 @@ import data from '../data/conteudo.json';
         welcomeTitle: 'BEM-VINDO!',
         welcomeSubtitle: 'Role a página para ver a onda recuar e abrir o guia da casa e das praias.',
         scrollHint: 'Role para entrar',
-        btnSeeRules: 'Regras & Wi-Fi',
+        btnSeeRules: 'Regras da Casa',
         btnSeeBeaches: 'Guia de Praias',
-        copyBtn: 'Copiar',
-        copiedBtn: 'Copiado! ✓',
+        wifiLabel: 'Wi-Fi da Casa',
+        wifiTitle: 'Wi-Fi rápido incluso',
+        wifiSub: 'Senha entregue no check-in',
         scheduleLabel: 'Horários',
         caretakerNote: 'Caseiro recebe você na chegada',
         walkLabel: 'Faz tudo a pé',
@@ -883,10 +871,11 @@ import data from '../data/conteudo.json';
         heroBadge: 'Boiçucanga · São Sebastião',
         welcomeTitle: '¡BIENVENIDO!',
         welcomeSubtitle: 'Desliza la página para ver la ola retroceder y abrir la guía de la casa y las playas.',
-        btnSeeRules: 'Reglas y Wi-Fi',
+        btnSeeRules: 'Reglas de la Casa',
         btnSeeBeaches: 'Guía de Playas',
-        copyBtn: 'Copiar',
-        copiedBtn: '¡Copiado! ✓',
+        wifiLabel: 'Wi-Fi de la Casa',
+        wifiTitle: 'Wi-Fi rápido incluido',
+        wifiSub: 'Contraseña entregada en el check-in',
         scheduleLabel: 'Horarios',
         caretakerNote: 'El casero te recibe al llegar',
         walkLabel: 'Todo a pie',
@@ -922,10 +911,11 @@ import data from '../data/conteudo.json';
         heroBadge: 'Boiçucanga · São Sebastião',
         welcomeTitle: 'WELCOME!',
         welcomeSubtitle: 'Scroll the page to see the wave recede and open the house and beach guide.',
-        btnSeeRules: 'Rules & Wi-Fi',
+        btnSeeRules: 'House Rules',
         btnSeeBeaches: 'Beach Guide',
-        copyBtn: 'Copy',
-        copiedBtn: 'Copied! ✓',
+        wifiLabel: 'House Wi-Fi',
+        wifiTitle: 'Fast Wi-Fi included',
+        wifiSub: 'Password provided at check-in',
         scheduleLabel: 'Schedule',
         caretakerNote: 'Caretaker greets you on arrival',
         walkLabel: 'Walk everywhere',
@@ -1397,22 +1387,6 @@ import data from '../data/conteudo.json';
       } else {
         if (e.key === 'ArrowLeft') goToPlace(activePlaceIndex - 1);
         if (e.key === 'ArrowRight') goToPlace(activePlaceIndex + 1);
-      }
-    });
-
-    // Copiar senha do Wi-Fi com 1 toque
-    const copyWifiBtn = document.getElementById('copy-wifi-btn');
-    const copyWifiLabel = document.getElementById('copy-wifi-label');
-    copyWifiBtn?.addEventListener('click', async () => {
-      const pass = copyWifiBtn.getAttribute('data-password') || '';
-      try {
-        await navigator.clipboard.writeText(pass);
-      } catch {}
-      if (copyWifiLabel) {
-        copyWifiLabel.textContent = UI_TEXT[currentLang].copiedBtn;
-        setTimeout(() => {
-          copyWifiLabel.textContent = UI_TEXT[currentLang].copyBtn;
-        }, 2200);
       }
     });
 

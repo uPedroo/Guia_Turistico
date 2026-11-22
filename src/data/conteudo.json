@@ -12,15 +12,6 @@
     "reviewsCount": 4,
     "distanceBeachMeters": 700,
     "distanceMarketMeters": 100,
-    "wifi": {
-      "ssid": "Rona",
-      "password": "capeco120583cau",
-      "note": {
-        "pt": "Toque para copiar a senha instantaneamente",
-        "es": "Toca para copiar la contraseña al instante",
-        "en": "Tap to copy the password instantly"
-      }
-    },
     "schedule": {
       "checkIn": "14:00",
       "checkOut": "12:00",
