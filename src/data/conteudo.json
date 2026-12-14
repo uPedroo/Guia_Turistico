@@ -20,12 +20,14 @@
       "quietHours": "22:00 – 07:00"
     },
     "housePhotos": [
-      "/fotos/casa-2.jpg",
       "/fotos/casa-1.jpg",
+      "/fotos/casa-2.jpg",
+      "/fotos/casa-3.jpg",
       "/fotos/casa-4.jpg",
       "/fotos/casa-5.jpg",
-      "/fotos/casa-3.jpg",
-      "/fotos/casa-6.jpg"
+      "/fotos/casa-6.jpg",
+      "/fotos/casa-7.jpg",
+      "/fotos/casa-8.jpg"
     ]
   },
   "basicRules": [
@@ -106,6 +108,20 @@
     }
   ],
   "houseGuide": [
+    {
+      "icon": "bed",
+      "tone": "sun",
+      "title": {
+        "pt": "Camas & Acomodação",
+        "es": "Camas y Alojamiento",
+        "en": "Beds & Sleeping"
+      },
+      "desc": {
+        "pt": "O loft conta com 1 cama de casal e 1 bicama, com roupa de cama, travesseiros e toalhas inclusos.",
+        "es": "El loft cuenta con 1 cama matrimonial y 1 cama nido (bicama), con ropa de cama, almohadas y toallas incluidas.",
+        "en": "The loft features 1 double bed and 1 trundle bed, with bed linens, pillows, and towels included."
+      }
+    },
     {
       "icon": "snowflake",
       "tone": "sea",
@@ -487,6 +503,18 @@
     }
   ],
   "faq": [
+    {
+      "q": {
+        "pt": "Quais camas tem no loft?",
+        "es": "¿Qué camas hay en el loft?",
+        "en": "What beds are in the loft?"
+      },
+      "a": {
+        "pt": "O loft conta com 1 cama de casal e 1 bicama, ideal para casais, amigos ou família.",
+        "es": "El loft cuenta con 1 cama matrimonial y 1 cama nido (bicama), ideal para parejas, amigos o familia.",
+        "en": "The loft has 1 double bed and 1 trundle bed, ideal for couples, friends, or families."
+      }
+    },
     {
       "q": {
         "pt": "Tem roupa de cama, travesseiro e toalha?",

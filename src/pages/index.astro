@@ -207,7 +207,7 @@ import data from '../data/conteudo.json';
               </h3>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5" id="house-guide-grid">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5" id="house-guide-grid">
               {data.houseGuide.map((item, idx) => {
                 const bgClass =
                   item.tone === 'sea'
@@ -360,7 +360,7 @@ import data from '../data/conteudo.json';
               </a>
             </div>
 
-            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3">
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
               {data.property.housePhotos.map((src, idx) => (
                 <button
                   type="button"
