@@ -423,6 +423,34 @@ import data from '../data/conteudo.json';
           </div>
         </div>
       </section>
+
+      <!-- =========================================================
+           6. CONTATO DO ANFITRIÃO
+           ========================================================= -->
+      <footer id="contato" class="pt-4 pb-6">
+        <div class="max-w-3xl mx-auto px-4">
+          <div class="ag-card p-6 md:p-7 text-center space-y-3">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-sea-ink" data-i18n="contactEyebrow">
+              Contato
+            </p>
+            <h2 class="font-display text-2xl md:text-3xl text-ink" data-i18n="contactHeading">
+              Fale com o Pedro
+            </h2>
+            <p class="text-sm text-muted" data-i18n="contactSub">
+              Qualquer dúvida durante a estadia, é só chamar.
+            </p>
+            <div class="pt-1">
+              <a
+                href={data.property.hostPhoneHref}
+                class="inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-sea text-surface font-semibold text-sm shadow-sm hover:-translate-y-0.5 transition-transform"
+              >
+                <Icon name="phone" size={16} />
+                <span>{data.property.hostName} · {data.property.hostPhone}</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </footer>
     </div>
   </main>
 
@@ -855,6 +883,9 @@ import data from '../data/conteudo.json';
         loftInsideTitle: 'O loft por dentro',
         airbnbLinkText: 'Ver anúncio oficial no Airbnb →',
         faqHeading: 'Dúvidas Frequentes',
+        contactEyebrow: 'Contato',
+        contactHeading: 'Fale com o Pedro',
+        contactSub: 'Qualquer dúvida durante a estadia, é só chamar.',
         navHome: 'Início',
         navRules: 'Regras',
         navBeaches: 'Praias',
@@ -895,6 +926,9 @@ import data from '../data/conteudo.json';
         loftInsideTitle: 'El loft por dentro',
         airbnbLinkText: 'Ver anuncio oficial en Airbnb →',
         faqHeading: 'Preguntas Frecuentes',
+        contactEyebrow: 'Contacto',
+        contactHeading: 'Habla con Pedro',
+        contactSub: 'Si tienes cualquier duda durante tu estadía, contáctame.',
         navHome: 'Inicio',
         navRules: 'Reglas',
         navBeaches: 'Playas',
@@ -935,6 +969,9 @@ import data from '../data/conteudo.json';
         loftInsideTitle: 'Inside the loft',
         airbnbLinkText: 'View official listing on Airbnb →',
         faqHeading: 'Frequently Asked Questions',
+        contactEyebrow: 'Contact',
+        contactHeading: 'Contact Pedro',
+        contactSub: 'If you need anything during your stay, feel free to reach out.',
         navHome: 'Home',
         navRules: 'Rules',
         navBeaches: 'Beaches',

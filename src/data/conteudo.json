@@ -8,6 +8,8 @@
     },
     "airbnbUrl": "https://www.airbnb.com.br/rooms/1591517048996461842",
     "hostName": "Pedro",
+    "hostPhone": "(11) 93090-4835",
+    "hostPhoneHref": "tel:+5511930904835",
     "rating": "5,0",
     "reviewsCount": 4,
     "distanceBeachMeters": 700,
