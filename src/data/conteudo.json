@@ -16,7 +16,7 @@
     "distanceMarketMeters": 100,
     "schedule": {
       "checkIn": "14:00",
-      "checkOut": "12:00",
+      "checkOut": "11:00",
       "quietHours": "22:00 – 07:00"
     },
     "housePhotos": [
@@ -36,9 +36,9 @@
       "icon": "clock",
       "tone": "sea",
       "title": {
-        "pt": "Check-in 14h · Saída 12h",
-        "es": "Check-in 14h · Salida 12h",
-        "en": "Check-in 2 PM · Out 12 PM"
+        "pt": "Check-in 14h · Saída até 11h",
+        "es": "Check-in 14h · Salida hasta 11h",
+        "en": "Check-in 2 PM · Out by 11 AM"
       },
       "desc": {
         "pt": "O caseiro recebe você na chegada e entrega as chaves. Acesso por escada.",
@@ -570,9 +570,9 @@
         "en": "What's in the kitchen for cooking?"
       },
       "a": {
-        "pt": "Geladeira grande, cooktop a gás 2 bocas, micro-ondas, airfryer, cafeteira, assadeira, panelas, pratos, copos e talheres.",
-        "es": "Heladera grande, anafe a gas de 2 hornallas, microondas, airfryer, cafetera, fuente, ollas, platos, vasos y cubiertos.",
-        "en": "Full-size refrigerator, 2-burner gas cooktop, microwave, airfryer, coffee maker, baking pan, pots, dishes, glasses, and cutlery."
+        "pt": "Geladeira grande, cooktop a gás 2 bocas, micro-ondas, airfryer, cafeteira, panelas, pratos, copos e talheres.",
+        "es": "Heladera grande, anafe a gas de 2 hornallas, microondas, airfryer, cafetera, ollas, platos, vasos y cubiertos.",
+        "en": "Full-size refrigerator, 2-burner gas cooktop, microwave, airfryer, coffee maker, pots, dishes, glasses, and cutlery."
       }
     }
   ],
